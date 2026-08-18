@@ -1,6 +1,6 @@
 # Olá, eu sou a Natália! 👋
 
-Bem-vindo(a) ao meu perfil! Sou estudante de Análise e Desenvolvimento de Sistemas focada em me tornar uma **Desenvolvedora Full Stack**. Possuo uma sólida base em Front-End, Cloud Computing, Infraestrutura de Redes e Segurança Digital, buscando criar soluções modernas, escaláveis e seguras para a web.
+Bem-vindo(a) ao meu perfil! Sou estudante de Análise e Desenvolvimento de Sistemas focada em me tornar uma **Desenvolvedora Full Stack**. Possuo uma sólida base em Front-End, com estudos em Cloud Computing, Infraestrutura de Redes e Segurança Digital, buscando criar soluções modernas, escaláveis e seguras para a web.
 
 ---
 
@@ -9,7 +9,7 @@ Bem-vindo(a) ao meu perfil! Sou estudante de Análise e Desenvolvimento de Siste
 * 🎓 **Graduação:** Estudante de Análise e Desenvolvimento de Sistemas pela **UNINTER** (Previsão: 2027).
 * 💼 **Residência Tecnológica:** Experiência prática de 56h pelo programa federal **Conecta e Capacita (IFMG/CEPEDI)**, desenvolvendo soluções práticas de Front-End para organizações parceiras.
 * 📜 **Formação Complementar:** Certificada em Front-End (144h pelo IFMG), AWS Academy Cloud Foundations, Generative AI Foundations e trilhas de 140h em Redes e Cibersegurança pela Cisco/Senac-GO.
-* 🎯 **Próximo Passo:** Consolidar a base Front-End e iniciar os estudos em tecnologias de Back-End e Banco de Dados.
+* 🎯 **Próximo Passo:** Consolidar os estudos em tecnologias de Back-End e Banco de Dados.
 
 ---
 
@@ -33,5 +33,5 @@ Bem-vindo(a) ao meu perfil! Sou estudante de Análise e Desenvolvimento de Siste
 
 ## 📬 Como me encontrar:
 
-* 👔 **LinkedIn:** [Acesse meu perfil profissional aqui](LINK_DO_SEU_LINKEDIN)
+* 📄 **Currículo Web:** [Clique aqui para acessar meu currículo em React com meus dados](https://meu-curriculo-react-8f64.vercel.app/)
 * 🚀 **Projetos:** Confira minhas aplicações ativas hospedadas no **Vercel** logo abaixo nos meus repositórios!
