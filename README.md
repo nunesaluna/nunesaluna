@@ -1,6 +1,6 @@
 # Olá, eu sou a Natália! 👋
 
-Bem-vindo(a) ao meu perfil! Sou estudante de Análise e Desenvolvimento de Sistemas focada em me tornar uma **Desenvolvedora Full Stack**. Possuo uma sólida base em Front-End, com estudos em Cloud Computing, Infraestrutura de Redes e Segurança Digital, buscando criar soluções modernas, escaláveis e seguras para a web.
+Bem-vindo(a) ao meu perfil! Sou estudante de Análise e Desenvolvimento de Sistemas focada em me tornar uma **Desenvolvedora Full Stack**. Possuo uma sólida base em Front-End, com estudos em Cloud Computing, Infraestrutura de Redes e Segurança Digital, buscando criar soluções modernas, escaláveis e seguras.
 
 ---
 
